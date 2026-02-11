@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "../../styles/auth/ChangePassword.css";
+import "../../styles/auth/changePassword.css";
 import { useNavigate } from "react-router-dom";
 
 const ChangePassword = () => {
@@ -112,3 +112,4 @@ const ChangePassword = () => {
 };
 
 export default ChangePassword;
+

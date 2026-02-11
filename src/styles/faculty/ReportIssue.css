@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Layout */
+.faculty-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100vw;
+  background: #f4f6fb;
+}
+
+/* Sidebar */
+.faculty-sidebar {
+  width: 250px;
+  background: #1e3c72;
+  color: white;
+  padding: 25px 18px;
+}
+
+.faculty-logo {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.faculty-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faculty-menu a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.faculty-menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.faculty-menu .active {
+  background: white;
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+/* Main */
+.faculty-main {
+  flex: 1;
+  width: 100%;
+  padding: 35px;
+}
+
+/* Header */
+.faculty-header h1 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #1e3c72;
+}
+
+.faculty-header p {
+  margin-top: 6px;
+  color: #555;
+  font-size: 15px;
+  max-width: 750px;
+}
+
+/* Issue Card */
+.issue-card {
+  margin-top: 25px;
+  width: 100%;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.issue-card h2 {
+  font-size: 20px;
+  color: #2a5298;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.issue-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Inputs */
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+  color: #222;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 8px rgba(42, 82, 152, 0.25);
+}
+
+/* Textarea */
+textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* Issue Grid */
+.issue-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* Issue Box */
+.issue-box {
+  background: #f8f9ff;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 16px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.issue-box:hover {
+  border-color: #2a5298;
+  transform: translateY(-4px);
+}
+
+.issue-box.selected {
+  border: 2px solid #2a5298;
+  background: #eaf2ff;
+}
+
+.issue-icon {
+  font-size: 28px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.issue-box p {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Submit Button */
+.submit-btn {
+  padding: 14px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #1e3c72;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .faculty-sidebar {
+    display: none;
+  }
+
+  .faculty-main {
+    padding: 18px;
+  }
+
+  .faculty-header h1 {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.ef-layout {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background: #f4f7fc;
+}
+
+/* Sidebar */
+.ef-sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #1e3c72, #2a5298);
+  padding: 25px;
+  color: white;
+}
+
+.ef-logo {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.ef-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.ef-menu a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.ef-menu a:hover,
+.ef-menu a.active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main */
+.ef-main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.ef-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.ef-header h1 {
+  font-size: 28px;
+  color: #1e3c72;
+}
+
+.ef-header p {
+  color: #555;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.ef-back-btn {
+  text-decoration: none;
+  background: #2a5298;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.ef-back-btn:hover {
+  background: #1e3c72;
+}
+
+/* Form Card */
+.ef-form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.ef-form-card h2 {
+  margin-bottom: 20px;
+  color: #2a5298;
+  font-size: 18px;
+}
+
+/* Form */
+.ef-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.ef-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.ef-group input,
+.ef-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.ef-group input:focus,
+.ef-group select:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 6px rgba(42, 82, 152, 0.4);
+}
+
+.ef-group small {
+  font-size: 12px;
+  color: gray;
+}
+
+/* Buttons */
+.ef-btn-row {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.ef-btn-primary {
+  background: #2a5298;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ef-btn-primary:hover {
+  background: #1e3c72;
+}
+
+.ef-btn-secondary {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.ef-btn-secondary:hover {
+  background: #e0e7ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ef-layout {
+    flex-direction: column;
+  }
+
+  .ef-sidebar {
+    width: 100%;
+    text-align: center;
+  }
+
+  .ef-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

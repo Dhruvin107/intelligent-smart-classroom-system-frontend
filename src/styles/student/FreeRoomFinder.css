@@ -1,0 +1,142 @@
+.student-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7fe;
+}
+
+.student-sidebar {
+  width: 260px;
+  background: white;
+  padding: 30px 20px;
+  box-shadow: 4px 0 10px rgba(0,0,0,0.05);
+}
+
+.student-logo {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: #4318ff;
+  margin-bottom: 40px;
+}
+
+.student-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.student-menu a,
+.logout-link {
+  padding: 12px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #a3aed0;
+  font-weight: 600;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.student-menu a.active,
+.student-menu a:hover,
+.logout-link:hover {
+  background: #4318ff;
+  color: white;
+}
+
+.student-main {
+  flex: 1;
+  padding: 40px;
+}
+
+.student-header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #2b3674;
+}
+
+.student-header p {
+  color: #707ebe;
+  margin-bottom: 30px;
+}
+
+.finder-controls {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.finder-controls input,
+.finder-controls select {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #e0e5f2;
+  min-width: 160px;
+}
+
+.manual-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.mode-toggle {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #e0e5f2;
+  background: #f4f7fe;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mode-toggle.active {
+  background: #fff4cc;
+  color: #ff8f00;
+}
+
+.refresh-btn {
+  background: #4318ff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.finder-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.room-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.room-table th,
+.room-table td {
+  padding: 15px;
+  border-bottom: 1px solid #f4f7fe;
+}
+
+.status {
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.status.free { background: #e6faf5; color: #05cd99; }
+.status.occupied { background: #fff5f5; color: #ee5d50; }
+.status.all-free { background: #e9f3ff; color: #4318ff; }
+
+.no-data {
+  text-align: center;
+  padding: 30px;
+  color: #a3aed0;
+}

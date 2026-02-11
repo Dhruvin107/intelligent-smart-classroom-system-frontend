@@ -1,0 +1,195 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Layout */
+.edit-admin-layout {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+/* Sidebar */
+.edit-admin-sidebar {
+  width: 220px;
+  background: #1e3c72;
+  color: white;
+  padding: 25px 15px;
+}
+
+.edit-admin-logo {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.edit-admin-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.edit-admin-menu a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.edit-admin-menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.edit-admin-menu .active {
+  background: white;
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+.sa-logout-btn {
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 16px;
+  text-align: left;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.sa-logout-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Content */
+.edit-admin-main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.edit-admin-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1e3c72;
+}
+
+.edit-admin-header p {
+  margin-top: 6px;
+  color: #555;
+  max-width: 650px;
+}
+
+/* Card */
+.edit-admin-card {
+  margin-top: 25px;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.edit-admin-card h2 {
+  font-size: 20px;
+  color: #2a5298;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.edit-admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 6px rgba(42, 82, 152, 0.3);
+}
+
+/* Buttons */
+.form-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.update-btn {
+  padding: 14px 20px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.update-btn:hover {
+  background: #1e3c72;
+}
+
+.cancel-btn {
+  padding: 14px 20px;
+  background: #ddd;
+  color: #333;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #bbb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .edit-admin-sidebar {
+    display: none;
+  }
+
+  .edit-admin-main {
+    padding: 15px;
+  }
+
+  .edit-admin-header h1 {
+    font-size: 22px;
+  }
+}

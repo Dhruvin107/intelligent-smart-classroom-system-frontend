@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Container */
+.otp-container {
+  min-height: 100vh;
+  display: flex;
+  width: 100vw;
+  align-items: center;
+  justify-content: center;
+  background: #f4f6fb;
+  padding: 20px;
+}
+
+/* OTP Box */
+.otp-box {
+  background: white;
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Header */
+.otp-box h2 {
+  font-size: 26px;
+  color: #1e3c72;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.otp-box p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* OTP Inputs */
+.otp-inputs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.otp-inputs input {
+  width: 50px;
+  height: 50px;
+  font-size: 22px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.otp-inputs input:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 6px rgba(42, 82, 152, 0.3);
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: #2a5298;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #1e3c72;
+}
+
+/* Footer */
+.otp-footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #555;
+}
+
+.otp-footer a,
+.otp-footer span {
+  color: #2a5298;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.otp-footer span:hover,
+.otp-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+  .otp-box {
+    padding: 25px 20px;
+  }
+
+  .otp-inputs input {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .otp-box h2 {
+    font-size: 22px;
+  }
+}

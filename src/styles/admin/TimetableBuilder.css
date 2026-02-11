@@ -1,0 +1,252 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.tt-layout {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background: #f4f7fc;
+}
+
+/* Sidebar */
+.tt-sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #1e3c72, #2a5298);
+  padding: 25px;
+  color: white;
+}
+
+.tt-logo {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.tt-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tt-menu a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.tt-menu a:hover,
+.tt-menu a.active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main */
+.tt-main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.tt-header {
+  margin-bottom: 25px;
+}
+
+.tt-header h1 {
+  font-size: 28px;
+  color: #1e3c72;
+}
+
+.tt-header p {
+  color: #555;
+}
+
+/* Form Card */
+.tt-form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.tt-form-card h2 {
+  margin-bottom: 20px;
+  color: #2a5298;
+}
+
+/* Form */
+.tt-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.tt-group label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.tt-group input,
+.tt-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+/* Button */
+.tt-btn {
+  grid-column: span 2;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2a5298;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.tt-btn:hover {
+  background: #1e3c72;
+}
+
+/* Timetable Grid */
+.tt-grid-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.tt-grid-card h2 {
+  margin-bottom: 15px;
+  color: #2a5298;
+}
+
+.tt-grid-wrapper {
+  overflow-x: auto;
+}
+
+.tt-grid {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 8px;
+}
+
+.tt-grid th {
+  background: #d9e3f3;
+  padding: 15px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.time-col {
+  background: #bfcde6 !important;
+}
+
+.time-slot {
+  background: #e8eef9;
+  padding: 15px;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+.lecture-cell {
+  background: #f8fbff;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+}
+
+.lecture-box {
+  background: #9fd3d3;
+  padding: 12px;
+  border-radius: 12px;
+  color: #111;
+  position: relative;
+}
+
+.lecture-box h4 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lecture-box p {
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.lecture-box span {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.empty-cell {
+  color: gray;
+  font-size: 13px;
+}
+
+/* Update/Delete Buttons inside Lecture Box */
+.lecture-actions {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  background: #f39c12;
+}
+
+.edit-btn:hover {
+  background: #e67e22;
+}
+
+.delete-btn {
+  background: #e74c3c;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tt-layout {
+    flex-direction: column;
+  }
+
+  .tt-sidebar {
+    width: 100%;
+    text-align: center;
+  }
+
+  .tt-btn {
+    grid-column: span 1;
+  }
+}

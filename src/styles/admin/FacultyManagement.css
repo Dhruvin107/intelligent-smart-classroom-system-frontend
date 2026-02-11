@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Layout */
+.faculty-page {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  padding: 30px 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.menu a {
+  display: block;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  text-decoration: none;
+  color: white;
+  border-radius: 10px;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.menu .active {
+  background: rgba(255, 255, 255, 0.35);
+  font-weight: 600;
+}
+
+/* Main Content */
+.faculty-content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.faculty-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 20px 25px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.faculty-header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Add Button */
+.add-btn {
+  background: #2a5298;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #1e3c72;
+}
+
+/* Search */
+.faculty-search {
+  margin-bottom: 20px;
+}
+
+.faculty-search input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.faculty-search input:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 6px rgba(42, 82, 152, 0.3);
+}
+
+/* Table Box */
+.faculty-table-box {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.faculty-table-box h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+/* Table */
+.faculty-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.faculty-table th,
+.faculty-table td {
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.faculty-table th {
+  background: #f1f4ff;
+  color: #2a5298;
+  font-weight: 600;
+}
+
+.faculty-table tr {
+  border-bottom: 1px solid #eee;
+}
+
+.faculty-table tr:hover {
+  background: #f9fbff;
+}
+
+/* Status */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status.active {
+  background: rgba(46, 204, 113, 0.15);
+  color: #27ae60;
+}
+
+.status.inactive {
+  background: rgba(231, 76, 60, 0.15);
+  color: #e74c3c;
+}
+
+/* Action Buttons */
+.action-btn {
+  border: none;
+  padding: 7px 12px;
+  margin-right: 6px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.action-btn.edit {
+  background: rgba(52, 152, 219, 0.15);
+  color: #2980b9;
+}
+
+.action-btn.edit:hover {
+  background: rgba(52, 152, 219, 0.3);
+}
+
+.action-btn.delete {
+  background: rgba(231, 76, 60, 0.15);
+  color: #c0392b;
+}
+
+.action-btn.delete:hover {
+  background: rgba(231, 76, 60, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sidebar {
+    display: none;
+  }
+
+  .faculty-content {
+    padding: 15px;
+  }
+
+  .faculty-header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}

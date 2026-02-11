@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Layout */
+.faculty-layout {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+/* Sidebar */
+.faculty-sidebar {
+  width: 240px;
+  background: #1e3c72;
+  color: white;
+  padding: 25px 15px;
+}
+
+.faculty-logo {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.faculty-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faculty-menu a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.faculty-menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.faculty-menu .active {
+  background: white;
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+/* Main */
+.faculty-main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.faculty-header {
+  margin-bottom: 25px;
+}
+
+.faculty-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1e3c72;
+}
+
+.faculty-header p {
+  margin-top: 6px;
+  color: #555;
+}
+
+/* Timetable Card */
+.timetable-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.timetable-card h2 {
+  font-size: 20px;
+  color: #2a5298;
+  margin-bottom: 20px;
+}
+
+/* Wrapper */
+.timetable-wrapper {
+  overflow-x: auto;
+}
+
+/* Grid Table */
+.timetable-grid {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.timetable-grid thead {
+  background: #2a5298;
+  color: white;
+}
+
+.timetable-grid th,
+.timetable-grid td {
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+  border: 1px solid #eee;
+}
+
+/* Time Column */
+.time-col {
+  background: #1e3c72;
+  color: white;
+  font-weight: 600;
+}
+
+.time-slot {
+  font-weight: 600;
+  color: #1e3c72;
+}
+
+/* Lecture Box */
+.lecture-box {
+  background: #eaf2ff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.lecture-box h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e3c72;
+}
+
+.lecture-box p {
+  font-size: 13px;
+  color: #444;
+}
+
+/* Free Slot */
+.free-slot {
+  color: green;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .faculty-sidebar {
+    display: none;
+  }
+
+  .faculty-main {
+    padding: 15px;
+  }
+
+  .faculty-header h1 {
+    font-size: 22px;
+  }
+}

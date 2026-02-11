@@ -1,0 +1,259 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.af-layout {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background: #f4f7fc;
+}
+
+/* Sidebar */
+.af-sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #1e3c72, #2a5298);
+  padding: 25px;
+  color: white;
+}
+
+.af-logo {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.af-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.af-menu a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.af-menu a:hover,
+.af-menu a.active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main */
+.af-main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.af-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.af-header h1 {
+  font-size: 28px;
+  color: #1e3c72;
+}
+
+.af-header p {
+  color: #555;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.af-back-btn {
+  text-decoration: none;
+  background: #2a5298;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.af-back-btn:hover {
+  background: #1e3c72;
+}
+
+/* Form Card */
+.af-form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.af-form-card h2 {
+  margin-bottom: 20px;
+  color: #2a5298;
+  font-size: 18px;
+}
+
+/* Form */
+.af-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.af-group label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+  color: #333;
+}
+
+.af-group input,
+.af-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.af-group input:focus,
+.af-group select:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 6px rgba(42, 82, 152, 0.4);
+}
+
+/* Buttons Row */
+.af-btn-row {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.af-btn-primary {
+  background: #2a5298;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.af-btn-primary:hover {
+  background: #1e3c72;
+}
+
+.af-btn-secondary {
+  background: #eef2ff;
+  color: #1e3c72;
+  border: 1px solid #c7d2fe;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.af-btn-secondary:hover {
+  background: #e0e7ff;
+}
+
+/* Table Card */
+.af-table-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.af-table-header h2 {
+  color: #2a5298;
+  margin-bottom: 4px;
+}
+
+.af-table-header p {
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* Table */
+.af-table-wrapper {
+  overflow-x: auto;
+}
+
+.af-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.af-table th,
+.af-table td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  font-size: 14px;
+}
+
+.af-table th {
+  background: #f0f4ff;
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+/* Empty */
+.af-empty {
+  color: gray;
+  font-size: 14px;
+}
+
+/* Status */
+.af-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.af-status.active {
+  background: #e8f5e9;
+  color: #27ae60;
+}
+
+.af-status.inactive {
+  background: #ffebee;
+  color: #e53935;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .af-layout {
+    flex-direction: column;
+  }
+
+  .af-sidebar {
+    width: 100%;
+    text-align: center;
+  }
+
+  .af-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

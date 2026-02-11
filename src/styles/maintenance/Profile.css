@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Layout */
+.maintenance-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+/* Sidebar */
+.maintenance-sidebar {
+  width: 240px;
+  background: #1e3c72;
+  color: white;
+  padding: 25px 15px;
+}
+
+.maintenance-logo {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+.maintenance-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.maintenance-menu a,
+.maintenance-menu button {
+  color: white;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  font-size: 15px;
+}
+
+.maintenance-menu a:hover,
+.maintenance-menu button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.maintenance-menu .active {
+  background: white;
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+.logout-link {
+  margin-top: auto;
+}
+
+/* Main */
+.maintenance-main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.maintenance-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1e3c72;
+}
+
+.maintenance-header p {
+  margin-top: 6px;
+  color: #555;
+}
+
+/* Profile Card */
+.profile-card {
+  display: flex;
+  gap: 40px;
+  margin-top: 25px;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+  flex-wrap: wrap;
+}
+
+/* Left */
+.profile-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 220px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.profile-left h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2a5298;
+}
+
+.profile-left p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Right Form */
+.profile-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 6px rgba(42, 82, 152, 0.3);
+}
+
+/* Buttons */
+.profile-btns {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.edit-btn,
+.save-btn {
+  padding: 12px 20px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.edit-btn:hover,
+.save-btn:hover {
+  background: #1e3c72;
+}
+
+.cancel-btn {
+  padding: 12px 20px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .maintenance-sidebar {
+    display: none;
+  }
+
+  .maintenance-main {
+    padding: 15px;
+  }
+
+  .profile-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profile-right {
+    width: 100%;
+  }
+}

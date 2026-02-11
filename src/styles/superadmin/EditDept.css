@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Layout */
+.sa-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+/* Sidebar */
+.sa-sidebar {
+  width: 240px;
+  background: #1e3c72;
+  color: white;
+  padding: 25px 15px;
+}
+
+.sa-logo {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+.sa-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sa-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.sa-menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.sa-menu .active {
+  background: white;
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+.sa-logout-btn {
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 16px;
+  text-align: left;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.sa-logout-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main */
+.sa-main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.sa-header h1 {
+  font-size: 28px;
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+.sa-header p {
+  margin-top: 6px;
+  color: #555;
+  max-width: 650px;
+}
+
+/* Form Card */
+.sa-form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+  margin-top: 25px;
+}
+
+.sa-form-card h2 {
+  color: #2a5298;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.sa-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 6px rgba(42, 82, 152, 0.3);
+}
+
+/* Button */
+.sa-btn {
+  padding: 14px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sa-btn:hover {
+  background: #1e3c72;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sa-sidebar {
+    display: none;
+  }
+
+  .sa-main {
+    padding: 15px;
+  }
+
+  .sa-header h1 {
+    font-size: 22px;
+  }
+}

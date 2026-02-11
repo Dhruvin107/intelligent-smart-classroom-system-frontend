@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Layout */
+.edit-classroom-layout {
+  min-height: 100vh;
+  width: 100vw;
+  padding: 40px;
+  background: #f4f6fb;
+}
+
+/* Header */
+.edit-classroom-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.edit-classroom-header h1 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #1e3c72;
+}
+
+.edit-classroom-header p {
+  font-size: 15px;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* Form Card */
+.edit-classroom-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Form */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #2a5298;
+  box-shadow: 0px 0px 6px rgba(42, 82, 152, 0.3);
+}
+
+/* Buttons */
+.form-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.submit-btn {
+  flex: 1;
+  padding: 14px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #1e3c72;
+}
+
+.cancel-btn {
+  flex: 1;
+  padding: 14px;
+  background: #ddd;
+  color: #333;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #bbb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .edit-classroom-layout {
+    padding: 20px;
+  }
+
+  .edit-classroom-card {
+    padding: 20px;
+  }
+
+  .edit-classroom-header h1 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,234 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Layout */
+.student-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+/* Sidebar */
+.student-sidebar {
+  width: 250px;
+  background: #0f4c75;
+  color: white;
+  padding: 25px 18px;
+}
+
+.student-logo {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.student-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.student-menu a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.student-menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.student-menu .active {
+  background: white;
+  color: #0f4c75;
+  font-weight: 600;
+}
+
+/* Main */
+.student-main {
+  flex: 1;
+  padding: 35px;
+}
+
+/* Header */
+.student-header h1 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #0f4c75;
+}
+
+.student-header p {
+  margin-top: 6px;
+  color: #555;
+  max-width: 700px;
+}
+
+/* Cards */
+.issue-card,
+.history-card {
+  margin-top: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.issue-card h2,
+.history-card h2 {
+  font-size: 20px;
+  color: #0f4c75;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.issue-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.form-group.full {
+  grid-column: span 2;
+}
+
+/* Button */
+.submit-btn {
+  grid-column: span 2;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #0f4c75;
+  color: white;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #08324e;
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.history-table thead {
+  background: #0f4c75;
+  color: white;
+}
+
+.history-table th,
+.history-table td {
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+  border: 1px solid #eee;
+}
+
+/* Priority Badges */
+.priority {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.priority.low {
+  background: rgba(0, 200, 0, 0.15);
+  color: green;
+}
+
+.priority.medium {
+  background: rgba(255, 165, 0, 0.2);
+  color: orange;
+}
+
+.priority.high {
+  background: rgba(255, 0, 0, 0.15);
+  color: red;
+}
+
+/* Status */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.resolved {
+  background: rgba(0, 200, 0, 0.15);
+  color: green;
+}
+
+.pending {
+  background: rgba(255, 0, 0, 0.15);
+  color: red;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .student-sidebar {
+    display: none;
+  }
+
+  .student-main {
+    padding: 18px;
+  }
+
+  .issue-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-group.full {
+    grid-column: span 1;
+  }
+
+  .submit-btn {
+    grid-column: span 1;
+  }
+}

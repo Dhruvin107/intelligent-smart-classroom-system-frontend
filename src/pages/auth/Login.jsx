@@ -14,7 +14,7 @@ const Login = () => {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  // Super Admin credentials (manually set)
+  // ✅ Super Admin credentials (manual)
   const superAdminCredentials = {
     email: "dhruvinkapadiya218@gmail.com",
     password: "Admin123",
@@ -35,16 +35,17 @@ const Login = () => {
 
     setLoading(true);
 
-    // Check for Super Admin manually
+    // ✅ Super Admin Login (No API)
     if (formData.role === "Super Admin") {
       if (
         formData.email === superAdminCredentials.email &&
         formData.password === superAdminCredentials.password
       ) {
         const userData = { email: formData.email, role: "Super Admin" };
+
         localStorage.setItem("user", JSON.stringify(userData));
         localStorage.setItem("role", "Super Admin");
-        localStorage.setItem("token", "dummy-superadmin-token"); // If token is needed
+        localStorage.setItem("token", "dummy-superadmin-token");
 
         alert("Login Successful ✅");
         navigate("/superadmin-dashboard");
@@ -55,25 +56,26 @@ const Login = () => {
       return;
     }
 
-    // For other roles, continue normal API login
+    // ✅ API Login for other roles (FIXED)
     try {
-      const res = await fetch("http://localhost:5000/api/auth/login", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
+      const res = await fetch(
+        `${import.meta.env.VITE_API_URL}/api/auth/login`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(formData),
+        }
+      );
 
       const data = await res.json();
 
       if (res.ok) {
-        // ✅ Store session data
         localStorage.setItem("user", JSON.stringify(data.user));
         localStorage.setItem("role", formData.role);
-        localStorage.setItem("token", data.token || "dummy-token"); // Backend seems not to send token yet, using dummy if missing
+        localStorage.setItem("token", data.token || "dummy-token");
 
         alert(data.message);
 
-        // Redirect based on role
         if (formData.role === "Admin (HOD)") {
           navigate("/admin-dashboard");
         } else if (formData.role === "Faculty") {
@@ -158,7 +160,10 @@ const Login = () => {
 
           <div className="login-footer">
             <p>
-              Forgot your password? <span><a href="/forgot-password">Reset Here</a></span>
+              Forgot your password?{" "}
+              <span>
+                <a href="/forgot-password">Reset Here</a>
+              </span>
             </p>
             <p>
               Don’t have an account? <a href="/choose-role">Choose Role</a>
